@@ -1,0 +1,14 @@
+C:\Projetos\Estudos\PropertyNameCaseInsensitive\PropertyNameCaseInsensitive\bin\Debug\net10.0\PropertyNameCaseInsensitive.exe
+C:\Projetos\Estudos\PropertyNameCaseInsensitive\PropertyNameCaseInsensitive\bin\Debug\net10.0\PropertyNameCaseInsensitive.deps.json
+C:\Projetos\Estudos\PropertyNameCaseInsensitive\PropertyNameCaseInsensitive\bin\Debug\net10.0\PropertyNameCaseInsensitive.runtimeconfig.json
+C:\Projetos\Estudos\PropertyNameCaseInsensitive\PropertyNameCaseInsensitive\bin\Debug\net10.0\PropertyNameCaseInsensitive.dll
+C:\Projetos\Estudos\PropertyNameCaseInsensitive\PropertyNameCaseInsensitive\bin\Debug\net10.0\PropertyNameCaseInsensitive.pdb
+C:\Projetos\Estudos\PropertyNameCaseInsensitive\PropertyNameCaseInsensitive\obj\Debug\net10.0\PropertyNameCaseInsensitive.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projetos\Estudos\PropertyNameCaseInsensitive\PropertyNameCaseInsensitive\obj\Debug\net10.0\PropertyNameCaseInsensitive.AssemblyInfoInputs.cache
+C:\Projetos\Estudos\PropertyNameCaseInsensitive\PropertyNameCaseInsensitive\obj\Debug\net10.0\PropertyNameCaseInsensitive.AssemblyInfo.cs
+C:\Projetos\Estudos\PropertyNameCaseInsensitive\PropertyNameCaseInsensitive\obj\Debug\net10.0\PropertyNameCaseInsensitive.csproj.CoreCompileInputs.cache
+C:\Projetos\Estudos\PropertyNameCaseInsensitive\PropertyNameCaseInsensitive\obj\Debug\net10.0\PropertyNameCaseInsensitive.dll
+C:\Projetos\Estudos\PropertyNameCaseInsensitive\PropertyNameCaseInsensitive\obj\Debug\net10.0\refint\PropertyNameCaseInsensitive.dll
+C:\Projetos\Estudos\PropertyNameCaseInsensitive\PropertyNameCaseInsensitive\obj\Debug\net10.0\PropertyNameCaseInsensitive.pdb
+C:\Projetos\Estudos\PropertyNameCaseInsensitive\PropertyNameCaseInsensitive\obj\Debug\net10.0\PropertyNameCaseInsensitive.genruntimeconfig.cache
+C:\Projetos\Estudos\PropertyNameCaseInsensitive\PropertyNameCaseInsensitive\obj\Debug\net10.0\ref\PropertyNameCaseInsensitive.dll
